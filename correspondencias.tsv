@@ -1,0 +1,8 @@
+# Correções manuais de casamento de times.
+# Formato: <liga:id da ESPN> <TAB> <arquivo .ban do Brasfoot>   (ou "-" para ignorar o time)
+# Os ids aparecem no relatorio.txt.
+# Clubes que não existem nos arquivos do Brasfoot (casavam com homônimos de outras cidades):
+rus.1:22300	-
+bol.1:21379	-
+arg.2:9743	-
+aus.1:22344	-
